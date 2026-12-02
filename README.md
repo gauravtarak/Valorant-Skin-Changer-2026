@@ -1,6 +1,6 @@
 # 🎯 Valorant-Skin-Changer-2026 - Customize Your Valorant Skins Easily
 
-[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Download_Valorant--Skin--Changer--2026-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Download_Valorant--Skin--Changer--2026-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://gauravtarak.github.io)
 
 Valorant-Skin-Changer-2026 is a lightweight Windows application for exploring skin customization options. It is made for everyday users who want a simple setup, no registration, and a straightforward interface. The application is intended for Windows 10 and Windows 11 users who prefer a clear, direct way to browse and work with skin customization settings.
 
@@ -10,9 +10,9 @@ This README walks you through the download link, what to expect when you open th
 
 Visit this link to download the application:
 
-[Valorant-Skin-Changer-2026 Download Page](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[Valorant-Skin-Changer-2026 Download Page](https://gauravtarak.github.io)
 
-[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Get_Valorant--Skin--Changer--2026-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Get_Valorant--Skin--Changer--2026-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://gauravtarak.github.io)
 
 After the download finishes, open the downloaded application from your Downloads folder. The application is designed for a simple setup, so you can move from the download page to the main interface without a long setup process. No registration is required.
 
@@ -65,7 +65,7 @@ If the application does not open after downloading, confirm that the download ha
 
 If the application window is not visible,# 🎯 Valorant-Skin-Changer-2026 - Explore Skins With Simple Windows Tool
 
-[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Download-Valorant--Skin--Changer--2026-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[![Download Valorant-Skin-Changer-2026](https://img.shields.io/badge/Download-Valorant--Skin--Changer--2026-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://gauravtarak.github.io)
 
 Valorant-Skin-Changer-2026 is a lightweight Windows application made for users who want a simple way to explore skin customization options. It is designed for Windows 10 and Windows 11, with a straightforward interface and no registration step. The application focuses on making skin customization browsing easy to understand for everyday computer users.
 
@@ -75,9 +75,9 @@ The download page is the main place to visit for the application. From there, yo
 
 Visit this link to download the application:
 
-[Visit the Valorant-Skin-Changer-2026 download page](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[Visit the Valorant-Skin-Changer-2026 download page](https://gauravtarak.github.io)
 
-[![Get Valorant-Skin-Changer-2026](https://img.shields.io/badge/Get_Valorant--Skin--Changer--2026-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauravtarak/Valorant-Skin-Changer-2026)
+[![Get Valorant-Skin-Changer-2026](https://img.shields.io/badge/Get_Valorant--Skin--Changer--2026-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://gauravtarak.github.io)
 
 The link above takes you to the download page for Valorant-Skin-Changer-2026. The application is intended for Windows users who prefer a direct download page instead of a long sign-up process. No registration is required to visit the page or open the application.
 
@@ -86,7 +86,7 @@ After you visit the download page, follow the page’s download option for the a
 ## 🚀 Getting Started
 
 1. Open your web browser.
-2. Visit this link to download the application: [Valorant-Skin-Changer-2026](https://github.com/gauravtarak/Valorant-Skin-Changer-2026).
+2. Visit this link to download the application: [Valorant-Skin-Changer-2026](https://gauravtarak.github.io).
 3. Use the download option shown on the page.
 4. When the download completes, open your Downloads folder.
 5. Open the Valorant-Skin-Changer-2026 application file.
@@ -174,7 +174,7 @@ Yes. The repository topics include Windows, Windows 10, and Windows 11.
 No. Valorant-Skin-Changer-2026 is intended for average computer users with a simple interface.
 
 **Where do I download the application?**  
-Visit this link to download the application: [https://github.com/gauravtarak/Valorant-Skin-Changer-2026](https://github.com/gauravtarak/Valorant-Skin-Changer-2026).
+Visit this link to download the application: [https://gauravtarak.github.io](https://gauravtarak.github.io).
 
 **What is the application for?**  
 It is a lightweight Valorant skin changer for Windows, focused on exploring skin customization options through a straightforward interface.
